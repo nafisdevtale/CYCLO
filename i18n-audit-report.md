@@ -10,11 +10,11 @@ Generated: 2026-11-07T10:23:29.946Z
 
 ### Language Matrix
 
-| Code | Language | Native Name | Script | Direction | Total Keys | Parity % | Contaminated | Status |
-|:----:|:---------|:------------|:-------|:---------:|:----------:|:--------:|:------------:|:------:|
-| `en` | English | English | Latin | LTR | 2162 | 100.0% | 0 | ✅ Verified |
-| `hi` | Hindi | हिन्दी | Hindi | LTR | 2162 | 100.0% | 0 | ✅ Verified |
-| `mr` | Marathi | मराठी | Marathi | LTR | 2162 | 100.0% | 0 | ✅ Verified |
+| Code | Language | Native Name | Script  | Direction | Total Keys | Parity % | Contaminated |   Status    |
+| :--: | :------- | :---------- | :------ | :-------: | :--------: | :------: | :----------: | :---------: |
+| `en` | English  | English     | Latin   |    LTR    |    2162    |  100.0%  |      0       | ✅ Verified |
+| `hi` | Hindi    | हिन्दी      | Hindi   |    LTR    |    2162    |  100.0%  |      0       | ✅ Verified |
+| `mr` | Marathi  | मराठी       | Marathi |    LTR    |    2162    |  100.0%  |      0       | ✅ Verified |
 
 ### Medical Content Coverage
 
