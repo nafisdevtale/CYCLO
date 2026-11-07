@@ -1,5 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-import Diva from "@/pages/Diva.jsx";
+import { createFileRoute, lazyRouteComponent } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/diva")({
   head: () => ({
@@ -18,5 +17,5 @@ export const Route = createFileRoute("/diva")({
       },
     ],
   }),
-  component: Diva,
+  component: lazyRouteComponent(() => import("@/pages/Diva.jsx")),
 });

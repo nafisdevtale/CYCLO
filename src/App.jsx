@@ -64,7 +64,7 @@ import {
   isRTL,
   shouldUseNativeNumerals,
 } from "./lib/locale.js";
-import { translate, pick } from "./i18n/index.js";
+import { translate, pick, loadLanguage } from "./i18n/index.js";
 import {
   isStandalone,
   registerServiceWorker,
@@ -100,7 +100,22 @@ export function AppProvider({ children }) {
   const writes = useRef(Promise.resolve());
   const today = todayStr();
 
+  const [, setLangLoaded] = useState(() => prefs?.lang === "en");
+
+  useEffect(() => {
+    if (prefs?.lang && prefs.lang !== "en") {
+      loadLanguage(prefs.lang).then(() => {
+        setLangLoaded((prev) => !prev);
+      });
+    }
+  }, [prefs?.lang]);
+
   const setPrefs = useCallback((patch) => {
+    if (patch.lang && patch.lang !== "en") {
+      loadLanguage(patch.lang).then(() => {
+        setLangLoaded((prev) => !prev);
+      });
+    }
     setPrefsState((p) => {
       const n = { ...p, ...patch };
       savePrefs(n);

@@ -1,5 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-import Settings from "@/pages/Settings.jsx";
+import { createFileRoute, lazyRouteComponent } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/settings")({
   head: () => ({
@@ -18,5 +17,5 @@ export const Route = createFileRoute("/settings")({
       { name: "twitter:card", content: "summary" },
     ],
   }),
-  component: Settings,
+  component: lazyRouteComponent(() => import("@/pages/Settings.jsx")),
 });

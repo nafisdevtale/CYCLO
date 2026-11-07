@@ -1,5 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-import Reminders from "@/pages/Reminders.jsx";
+import { createFileRoute, lazyRouteComponent } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/reminders")({
   head: () => ({
@@ -15,5 +14,5 @@ export const Route = createFileRoute("/reminders")({
       { name: "twitter:card", content: "summary" },
     ],
   }),
-  component: Reminders,
+  component: lazyRouteComponent(() => import("@/pages/Reminders.jsx")),
 });

@@ -1,5 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-import Calendar from "@/pages/Calendar.jsx";
+import { createFileRoute, lazyRouteComponent } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/calendar")({
   head: () => ({
@@ -18,5 +17,5 @@ export const Route = createFileRoute("/calendar")({
       { name: "twitter:card", content: "summary" },
     ],
   }),
-  component: Calendar,
+  component: lazyRouteComponent(() => import("@/pages/Calendar.jsx")),
 });

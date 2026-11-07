@@ -1,5 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-import Instinct from "@/pages/Instinct.jsx";
+import { createFileRoute, lazyRouteComponent } from "@tanstack/react-router";
 
 function InstinctErrorComponent({ reset }) {
   return (
@@ -39,6 +38,6 @@ export const Route = createFileRoute("/instinct")({
       },
     ],
   }),
-  component: Instinct,
+  component: lazyRouteComponent(() => import("@/pages/Instinct.jsx")),
   errorComponent: InstinctErrorComponent,
 });

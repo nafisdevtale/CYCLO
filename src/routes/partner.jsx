@@ -1,5 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { PartnerConnectPage } from "@/pages/PartnerConnect.jsx";
+import { createFileRoute, lazyRouteComponent } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/partner")({
   head: () => ({
@@ -18,5 +17,5 @@ export const Route = createFileRoute("/partner")({
       { name: "twitter:card", content: "summary" },
     ],
   }),
-  component: PartnerConnectPage,
+  component: lazyRouteComponent(() => import("@/pages/PartnerConnect.jsx"), "PartnerConnectPage"),
 });

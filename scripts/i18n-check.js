@@ -4,6 +4,11 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { DICTS, KEY_ALIASES, translate } from "../src/i18n/index.js";
 import { LANGUAGES } from "../src/i18n/languages.js";
+import hi from "../src/i18n/hi.js";
+import mr from "../src/i18n/mr.js";
+
+DICTS.hi = hi;
+DICTS.mr = mr;
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);

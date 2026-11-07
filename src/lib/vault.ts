@@ -19,6 +19,7 @@
 
 import { CONFIG } from "../config.js";
 import { idbGet, idbWrite, idbDel } from "./storage.js";
+import { unlockWithDeviceAuthenticator } from "./authLock.ts";
 
 const enc = new TextEncoder();
 const dec = new TextDecoder();
@@ -426,7 +427,6 @@ export async function unlockVault(
   }
 
   if (method === "device") {
-    const { unlockWithDeviceAuthenticator } = await import("./authLock.ts");
     const vaultDEK = await unlockWithDeviceAuthenticator(vaultMeta);
     return { vaultDEK, vaultMeta };
   }

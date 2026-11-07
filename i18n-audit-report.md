@@ -1,32 +1,20 @@
-# Saheli 5.1 — Multilingual System Audit Report
+# Saheli 11.9 — Multilingual System Audit Report
 
-Generated: 2026-10-23T04:54:45.081Z
+Generated: 2026-11-07T10:23:29.946Z
 
 ### Summary
 
-- **Total Supported Languages**: 13
-- **Master Dictionary Keys**: 699 keys
-- **Key Parity Across All Languages**: 100.0%
-- **Verbatim Hindi Contamination in Regional Languages**: 0 keys
-- **RTL Support**: Urdu (`ur`) registered and styled with `dir="rtl"` and Nastaliq typography
+- **Supported Languages**: English (`en`), Hindi (`hi`), Marathi (`mr`) (3 total)
+- **Master Dictionary Keys**: 2162 keys
+- **Key Parity Across Supported Languages**: 100.0%
 
 ### Language Matrix
 
-| Code | Language  | Native Name | Script                  | Direction | Total Keys | Parity % | Contaminated |   Status    |
-| :--: | :-------- | :---------- | :---------------------- | :-------: | :--------: | :------: | :----------: | :---------: |
-| `en` | English   | English     | Latin                   |    LTR    |    699     |  100.0%  |      0       | ✅ Verified |
-| `hi` | Hindi     | हिन्दी      | Hindi                   |    LTR    |    699     |  100.0%  |      0       | ✅ Verified |
-| `mr` | Marathi   | मराठी       | Marathi                 |    LTR    |    699     |  100.0%  |      0       | ✅ Verified |
-| `te` | Telugu    | తెలుగు      | Telugu                  |    LTR    |    699     |  100.0%  |      0       | ✅ Verified |
-| `kn` | Kannada   | ಕನ್ನಡ       | Kannada                 |    LTR    |    699     |  100.0%  |      0       | ✅ Verified |
-| `ta` | Tamil     | தமிழ்       | Tamil                   |    LTR    |    699     |  100.0%  |      0       | ✅ Verified |
-| `bn` | Bengali   | বাংলা       | Bengali                 |    LTR    |    699     |  100.0%  |      0       | ✅ Verified |
-| `gu` | Gujarati  | ગુજરાતી     | Gujarati                |    LTR    |    699     |  100.0%  |      0       | ✅ Verified |
-| `pa` | Punjabi   | ਪੰਜਾਬੀ      | Punjabi                 |    LTR    |    699     |  100.0%  |      0       | ✅ Verified |
-| `ml` | Malayalam | മലയാളം      | Malayalam               |    LTR    |    699     |  100.0%  |      0       | ✅ Verified |
-| `or` | Odia      | ଓଡ଼ିଆ       | Odia                    |    LTR    |    699     |  100.0%  |      0       | ✅ Verified |
-| `as` | Assamese  | অসমীয়া     | Assamese                |    LTR    |    699     |  100.0%  |      0       | ✅ Verified |
-| `ur` | Urdu      | اردو        | Nastaliq / Perso-Arabic |    RTL    |    699     |  100.0%  |      0       | ✅ Verified |
+| Code | Language | Native Name | Script | Direction | Total Keys | Parity % | Contaminated | Status |
+|:----:|:---------|:------------|:-------|:---------:|:----------:|:--------:|:------------:|:------:|
+| `en` | English | English | Latin | LTR | 2162 | 100.0% | 0 | ✅ Verified |
+| `hi` | Hindi | हिन्दी | Hindi | LTR | 2162 | 100.0% | 0 | ✅ Verified |
+| `mr` | Marathi | मराठी | Marathi | LTR | 2162 | 100.0% | 0 | ✅ Verified |
 
 ### Medical Content Coverage
 

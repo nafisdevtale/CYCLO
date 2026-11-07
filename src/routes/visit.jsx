@@ -1,5 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-import VisitSummary from "@/pages/VisitSummary.jsx";
+import { createFileRoute, lazyRouteComponent } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/visit")({
   head: () => ({
@@ -18,5 +17,5 @@ export const Route = createFileRoute("/visit")({
       { name: "twitter:card", content: "summary" },
     ],
   }),
-  component: VisitSummary,
+  component: lazyRouteComponent(() => import("@/pages/VisitSummary.jsx")),
 });

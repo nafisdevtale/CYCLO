@@ -1,5 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-import FlashEssentials from "@/pages/FlashEssentials.jsx";
+import { createFileRoute, lazyRouteComponent } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/flash")({
   head: () => ({
@@ -12,5 +11,5 @@ export const Route = createFileRoute("/flash")({
       },
     ],
   }),
-  component: FlashEssentials,
+  component: lazyRouteComponent(() => import("@/pages/FlashEssentials.jsx")),
 });

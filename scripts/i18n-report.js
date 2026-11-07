@@ -1,7 +1,12 @@
 #!/usr/bin/env node
 import { DICTS } from "../src/i18n/index.js";
 import { LANGUAGES } from "../src/i18n/languages.js";
+import hi from "../src/i18n/hi.js";
+import mr from "../src/i18n/mr.js";
 import { writeFileSync } from "fs";
+
+DICTS.hi = hi;
+DICTS.mr = mr;
 
 const DEVANAGARI_LETTERS = /[\u0900-\u0963\u0966-\u097F]/;
 const SCRIPT_RANGES = {

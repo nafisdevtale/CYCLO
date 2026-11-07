@@ -1,5 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-import Feedback from "@/pages/Feedback.jsx";
+import { createFileRoute, lazyRouteComponent } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/feedback")({
   head: () => ({
@@ -12,5 +11,5 @@ export const Route = createFileRoute("/feedback")({
       },
     ],
   }),
-  component: Feedback,
+  component: lazyRouteComponent(() => import("@/pages/Feedback.jsx")),
 });

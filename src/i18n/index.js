@@ -1,6 +1,4 @@
 import en from "./en.js";
-import hi from "./hi.js";
-import mr from "./mr.js";
 import { LANGUAGES } from "./languages.js";
 
 import {
@@ -41,11 +39,40 @@ export {
   parseLocalizedNumber,
 };
 
+const languageLoaders = {
+  hi: () => import("./hi.js"),
+  mr: () => import("./mr.js"),
+};
+
 export const DICTS = {
   en,
-  hi,
-  mr,
+  hi: null,
+  mr: null,
 };
+
+const loadPromises = {};
+
+export function loadLanguage(lang) {
+  if (lang === "en" || !languageLoaders[lang]) {
+    return Promise.resolve(en);
+  }
+  if (DICTS[lang]) {
+    return Promise.resolve(DICTS[lang]);
+  }
+  if (!loadPromises[lang]) {
+    loadPromises[lang] = languageLoaders[lang]()
+      .then((mod) => {
+        const dict = mod.default || mod;
+        DICTS[lang] = dict;
+        return dict;
+      })
+      .catch((err) => {
+        console.error(`Failed to load translation for ${lang}:`, err);
+        return en;
+      });
+  }
+  return loadPromises[lang];
+}
 
 export const KEY_ALIASES = {
   // Diva aliases

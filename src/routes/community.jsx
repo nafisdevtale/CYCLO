@@ -1,5 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-import Community from "@/pages/Community.jsx";
+import { createFileRoute, lazyRouteComponent } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/community")({
   head: () => ({
@@ -18,5 +17,5 @@ export const Route = createFileRoute("/community")({
       { name: "twitter:card", content: "summary" },
     ],
   }),
-  component: Community,
+  component: lazyRouteComponent(() => import("@/pages/Community.jsx")),
 });

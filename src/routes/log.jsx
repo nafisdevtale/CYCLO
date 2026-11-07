@@ -1,5 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-import LogDay from "@/pages/LogDay.jsx";
+import { createFileRoute, lazyRouteComponent } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/log")({
   validateSearch: (s) => ({ date: typeof s.date === "string" ? s.date : undefined }),
@@ -19,5 +18,5 @@ export const Route = createFileRoute("/log")({
       { name: "twitter:card", content: "summary" },
     ],
   }),
-  component: LogDay,
+  component: lazyRouteComponent(() => import("@/pages/LogDay.jsx")),
 });

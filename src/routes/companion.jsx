@@ -1,5 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-import Companion from "@/pages/Companion.jsx";
+import { createFileRoute, lazyRouteComponent } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/companion")({
   head: () => ({
@@ -12,5 +11,5 @@ export const Route = createFileRoute("/companion")({
       },
     ],
   }),
-  component: Companion,
+  component: lazyRouteComponent(() => import("@/pages/Companion.jsx")),
 });
