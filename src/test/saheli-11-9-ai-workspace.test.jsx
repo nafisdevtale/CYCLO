@@ -31,7 +31,7 @@ describe("Saheli 11.9 — Draggable & Customizable AI Workspace", () => {
     render(<AiWorkspace t={mockT} />);
 
     expect(screen.getByTestId("saheli-ai-workspace")).toBeDefined();
-    expect(screen.getByText("Saheli AI Workspace")).toBeDefined();
+    expect(screen.getByText("CYCLO AI Workspace")).toBeDefined();
 
     for (const id of DEFAULT_SPECIALISTS_ORDER) {
       expect(screen.getByTestId(`workspace-card-${id}`)).toBeDefined();
