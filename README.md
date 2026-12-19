@@ -7,7 +7,7 @@
 
 **CYCLO** is a privacy-conscious menstrual health and cycle companion designed around dignity, accessibility, and user control. It brings cycle logging, health education, personal insights, supportive tools, and optional AI features into a responsive web application.
 
-**Live application:** [hackcache-saheli.vercel.app](https://hackcache-saheli.vercel.app)
+**Live application:** [cyclo-nafisdevtale7-2056.vercel.app](https://cyclo-nafisdevtale7-2056.vercel.app)
 
 ## Hackathon recognition
 
