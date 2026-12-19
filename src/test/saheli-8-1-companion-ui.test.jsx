@@ -64,7 +64,7 @@ describe("SAHELI 8.1 — Companion Dashboard & Global UI Repair", () => {
 
       expect(translate("en", "pet.adoptTitle")).toBe("Meet Your New Companion");
       expect(translate("en", "pet.adoptSubtitle")).toBe(
-        "Choose a companion to join your Saheli journey.",
+        "Choose a companion to join your CYCLO journey.",
       );
     });
 
@@ -109,7 +109,7 @@ describe("SAHELI 8.1 — Companion Dashboard & Global UI Repair", () => {
       expect(screen.getByText("Your Companion")).toBeInTheDocument();
       expect(screen.getByText("Meet Your New Companion")).toBeInTheDocument();
       expect(
-        screen.getByText("Choose a companion to join your Saheli journey."),
+        screen.getByText("Choose a companion to join your CYCLO journey."),
       ).toBeInTheDocument();
       expect(screen.getByText("15 Companions Available")).toBeInTheDocument();
 
