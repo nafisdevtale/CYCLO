@@ -9,6 +9,12 @@
 
 **Live application:** [hackcache-saheli.vercel.app](https://hackcache-saheli.vercel.app)
 
+## Hackathon recognition
+
+**4th Place — HackCache** | **Team Xspark**
+
+Saheli was presented at HackCache, where Team Xspark secured fourth place. The result is listed on the [official HackCache leaderboard](https://cachedinfo.in/hackcache).
+
 > **Health disclaimer:** Saheli is an educational and self-care companion. It is not a medical device and does not diagnose, treat, or replace advice from a qualified healthcare professional. Cycle and fertility estimates are uncertain and must not be used as contraception.
 
 ---
