@@ -1952,8 +1952,7 @@ export default {
   "guide.clearing": "Browser Clearing Notice",
   "guide.clearingDesc":
     "Clearing your browser site data or cookies may erase your local records. Be sure to export periodic backups.",
-  "guide.intro":
-    "How CYCLO keeps your personal health data private and completely on your device.",
+  "guide.intro": "How CYCLO keeps your personal health data private and completely on your device.",
   "guide.storage": "Local IndexedDB Storage",
   "guide.storageDesc":
     "All your diary entries, cycle records and settings remain strictly stored in your browser's private IndexedDB.",

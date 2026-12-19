@@ -37,8 +37,8 @@ For users who enable the optional App Lock PIN:
 | Symptoms, Pain & Mood  | IndexedDB (Client)         | **NO**         | Never              | Stays strictly on local device.                                                   |
 | Personal Notes         | IndexedDB (Client)         | **NO**         | Never              | Stays strictly on local device.                                                   |
 | User PIN & Salt        | Volatile RAM / Salt in IDB | **NO**         | Never              | Salt stored locally; PIN never persisted.                                         |
-| Ask CYCLO (Mode A)    | Client Memory              | **NO**         | Never              | Searches bundled local lessons 100% offline.                                      |
-| Ask CYCLO (Mode B)    | HTTPS Request Body         | **YES**        | AI Server Boundary | Explicit user click; sends ONLY the question text. Zero personal cycle data.      |
+| Ask CYCLO (Mode A)     | Client Memory              | **NO**         | Never              | Searches bundled local lessons 100% offline.                                      |
+| Ask CYCLO (Mode B)     | HTTPS Request Body         | **YES**        | AI Server Boundary | Explicit user click; sends ONLY the question text. Zero personal cycle data.      |
 | Web Push Endpoint      | Push Server (KV)           | **YES**        | Push Service       | Only if user explicitly enables remote push notifications. Zero medical payload.  |
 | Community Posts        | Supabase Database          | **YES**        | Supabase REST      | Only if adult user explicitly chooses to post in online forum. Under-18 disabled. |
 

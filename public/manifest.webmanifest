@@ -9,11 +9,7 @@
   "background_color": "#fcf8f6",
   "theme_color": "#a34438",
   "lang": "en",
-  "categories": [
-    "health",
-    "medical",
-    "lifestyle"
-  ],
+  "categories": ["health", "medical", "lifestyle"],
   "icons": [
     {
       "src": "/icon.svg",
