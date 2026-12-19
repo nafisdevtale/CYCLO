@@ -216,9 +216,9 @@ describe("SAHELI 11.7 — Fix The Running App", () => {
       expect(enDict["vault.storageStatus"]).toBe(
         "Your saved records are encrypted on this device.",
       );
-      expect(enDict["vault.appLockStatus"]).toBe("Choose how to unlock Saheli.");
+      expect(enDict["vault.appLockStatus"]).toBe("Choose how to unlock CYCLO.");
       expect(enDict["vault.accessExplanation"]).toBe(
-        "The encrypted vault is Saheli's protected local storage for your personal records. It is not a separate account and does not require an online login.",
+        "The encrypted vault is CYCLO's protected local storage for your personal records. It is not a separate account and does not require an online login.",
       );
 
       // Verify no confusing internal jargon leaked into user-facing copy
