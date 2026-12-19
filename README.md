@@ -1,11 +1,11 @@
-# Saheli — Privacy-First Menstrual Health & Cycle Companion
+# CYCLO — Privacy-First Menstrual Health & Cycle Companion
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Built with React](https://img.shields.io/badge/React-19-149eca?logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript)](https://www.typescriptlang.org/)
 [![PWA](https://img.shields.io/badge/App-Progressive%20Web%20App-5a4fcf)](https://web.dev/progressive-web-apps/)
 
-**Saheli (सहेली)** is a privacy-conscious menstrual health and cycle companion designed around dignity, accessibility, and user control. It brings cycle logging, health education, personal insights, supportive tools, and optional AI features into a responsive web application.
+**CYCLO** is a privacy-conscious menstrual health and cycle companion designed around dignity, accessibility, and user control. It brings cycle logging, health education, personal insights, supportive tools, and optional AI features into a responsive web application.
 
 **Live application:** [hackcache-saheli.vercel.app](https://hackcache-saheli.vercel.app)
 
@@ -13,9 +13,9 @@
 
 **4th Place — HackCache** | **Team Xspark**
 
-Saheli was presented at HackCache, where Team Xspark secured fourth place. The result is listed on the [official HackCache leaderboard](https://cachedinfo.in/hackcache).
+Originally presented as Saheli, CYCLO was presented at HackCache, where Team Xspark secured fourth place. The result is listed on the [official HackCache leaderboard](https://cachedinfo.in/hackcache).
 
-> **Health disclaimer:** Saheli is an educational and self-care companion. It is not a medical device and does not diagnose, treat, or replace advice from a qualified healthcare professional. Cycle and fertility estimates are uncertain and must not be used as contraception.
+> **Health disclaimer:** CYCLO is an educational and self-care companion. It is not a medical device and does not diagnose, treat, or replace advice from a qualified healthcare professional. Cycle and fertility estimates are uncertain and must not be used as contraception.
 
 ---
 
@@ -46,7 +46,7 @@ Feature availability can depend on browser support, user settings, and configure
 
 ## Architecture
 
-Saheli uses a client-led architecture. Core diary workflows and cycle calculations run in the browser; optional network-backed capabilities are kept separate.
+CYCLO uses a client-led architecture. Core diary workflows and cycle calculations run in the browser; optional network-backed capabilities are kept separate.
 
 ```mermaid
 flowchart TD
@@ -69,11 +69,11 @@ flowchart TD
 - Community, partner, and push functionality may transmit the minimum data needed to operate those features when enabled.
 - Local-first storage is not a substitute for device security, secure backups, or a formal privacy certification.
 
-See [Saheli Privacy Model](docs/SAHELI_PRIVACY_MODEL.md), [Security Threat Model](docs/SAHELI_11_SECURITY_THREAT_MODEL.md), and [Compliance Register](COMPLIANCE.md).
+See [CYCLO Privacy Model](docs/SAHELI_PRIVACY_MODEL.md), [Security Threat Model](docs/SAHELI_11_SECURITY_THREAT_MODEL.md), and [Compliance Register](COMPLIANCE.md).
 
 ## Safety and medical safeguards
 
-Saheli includes deterministic safety guidance and educational references, but automated keyword screening cannot identify every emergency or replace clinical assessment. Seek urgent in-person care for severe or rapidly worsening symptoms.
+CYCLO includes deterministic safety guidance and educational references, but automated keyword screening cannot identify every emergency or replace clinical assessment. Seek urgent in-person care for severe or rapidly worsening symptoms.
 
 - Cycle estimates are based on recorded history and are inherently uncertain.
 - Fertility estimates should never be relied on to prevent pregnancy.
@@ -105,8 +105,8 @@ The dependency and script definitions in [package.json](package.json) are the so
 ### Setup
 
 ```bash
-git clone https://github.com/nafisdevtale/Hackcache---Saheli-.git
-cd Hackcache---Saheli-
+git clone https://github.com/nafisdevtale/Hackcache---CYCLO-.git
+cd Hackcache---CYCLO-
 bun install
 bun run dev
 ```
@@ -164,4 +164,4 @@ This project is distributed under the [MIT License](https://opensource.org/licen
 
 ---
 
-_Saheli — a more private, thoughtful space for understanding your cycle and wellbeing._
+_CYCLO — a more private, thoughtful space for understanding your cycle and wellbeing._

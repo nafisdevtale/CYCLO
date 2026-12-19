@@ -1,9 +1,10 @@
-// Saheli Progressive Web App Service Worker
+// CYCLO Progressive Web App Service Worker
 // Versioned offline shell and explicit static asset allowlist caching.
 // PRIVACY NOTICE: Personal cycle records, logs, encrypted payloads, and PINs
 // live strictly in client-side IndexedDB/WebCrypto and are NEVER cached or intercepted.
 
 const CACHE_VERSION = "nova-v1";
+// Keep the legacy cache namespace so existing installs can migrate safely.
 const CACHE_NAME = `saheli-app-shell-${CACHE_VERSION}`;
 
 // Explicitly approved static asset allowlist
@@ -52,7 +53,7 @@ const OFFLINE_FALLBACK_HTML = `<!DOCTYPE html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Saheli – Offline</title>
+  <title>CYCLO – Offline</title>
   <style>
     body { font-family: system-ui, sans-serif; margin: 0; padding: 2rem 1rem; background: #fcf8f6; color: #2d1d1a; text-align: center; }
     .card { max-width: 24rem; margin: 3rem auto; padding: 2rem; background: #ffffff; border-radius: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
@@ -64,7 +65,7 @@ const OFFLINE_FALLBACK_HTML = `<!DOCTYPE html>
 </head>
 <body>
   <div class="card" role="alert">
-    <h1>Saheli – Offline</h1>
+    <h1>CYCLO – Offline</h1>
     <p>You are currently offline. Connect to the internet once to load the application shell.</p>
     <p>Once loaded, your diary and health guidance will remain fully accessible offline.</p>
     <button onclick="window.location.reload()">Try Again</button>

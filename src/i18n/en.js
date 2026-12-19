@@ -49,7 +49,7 @@ export default {
     "Generate a printable, one-page clinical summary of your recorded cycle lengths, symptom frequencies, pain levels, and custom doctor questions to take to your appointment.",
   "doc.diaryObservations": "Diary Pattern Observations",
   "doc.diaryObservationsEmpty":
-    "Continue logging your cycles and symptoms regularly. If unusual bleeding, severe cramps, or prolonged delays occur, Saheli will surface relevant clinical guidance here.",
+    "Continue logging your cycles and symptoms regularly. If unusual bleeding, severe cramps, or prolonged delays occur, CYCLO will surface relevant clinical guidance here.",
   "doc.teleManasTitle": "Tele-MANAS: 14416",
   "doc.teleManasSub": "24/7 Mental Health Support (Toll-Free)",
   "doc.unloggableWarningDesc":
@@ -71,7 +71,7 @@ export default {
   "comm.discussionTopics": "Discussion Topics",
   "comm.offlineModeTitle": "Offline or Local Peer Mode",
   "comm.offlineModeDesc":
-    "Saheli works local-first. When online, peer posts will sync automatically. You can still view your submissions and draft questions anytime.",
+    "CYCLO works local-first. When online, peer posts will sync automatically. You can still view your submissions and draft questions anytime.",
   "comm.tryReconnecting": "Try Reconnecting",
   "comm.startDiscussion": "Start Discussion",
   "aria.articleCategories": "Article categories",
@@ -209,7 +209,7 @@ export default {
   "eeve.subtitle": "Your Health AI Companion",
   "eeve.title": "Eeve",
   "diva.tagline": "One conversation. Three specialists.",
-  "diva.title": "Diva — Your Saheli AI Coordinator",
+  "diva.title": "DIVA — Your CYCLO AI Coordinator",
   "nav.diva": "Diva (Coordinator)",
   "instinct.dataPortability": "Data Portability",
   "instinct.tasteProfile": "Taste Profile",
@@ -269,7 +269,7 @@ export default {
   "ai.consentTitle": "Eeve — Health AI Companion",
   "ai.crisisTitle": "You Are Not Alone — Immediate Help Available",
   "ai.disclaimer":
-    "Saheli AI provides general health information only and cannot diagnose conditions, prescribe medications, or replace a qualified healthcare professional.",
+    "CYCLO AI provides general health information only and cannot diagnose conditions, prescribe medications, or replace a qualified healthcare professional.",
   "ai.emergencyAlert": "Immediate Medical Attention Needed",
   "ai.emergencyNotice":
     "For medical emergencies, severe pain, or heavy bleeding, contact 112 or visit a hospital immediately. AI cannot replace urgent medical care.",
@@ -302,7 +302,7 @@ export default {
   "ai.unconfigured":
     "AI service is currently unconfigured on the server. Local verified FAQs are always available.",
   "app.discreetName": "Diary",
-  "app.name": "Saheli",
+  "app.name": "CYCLO",
   "app.tagline": "Your private period companion",
   "ask.allFaq": "Questions and answers ({n})",
   "ask.browseAnswers": "Browse {n} answers",
@@ -340,7 +340,7 @@ export default {
   "cal.today": "Today (underlined)",
   "chime.description":
     "A gentle, short harmonic chime designed for non-startling reminders on shared family devices.",
-  "chime.enableSound": "Play Saheli Chime for Reminders",
+  "chime.enableSound": "Play CYCLO Chime for Reminders",
   "chime.enableSoundDesc": "Sounds an original bell chime when reminders fire in the app.",
   "chime.platformNotice":
     "Web browsers and operating systems restrict custom audio synthesis when the app is completely closed. When in the background, reminders use your device's standard quiet notification tone.",
@@ -349,7 +349,7 @@ export default {
   "chime.reducedSensory": "Gentle Sensory Stimulation",
   "chime.reducedSensoryDesc":
     "Softens the acoustic attack and volume for sensitive or neurodivergent users.",
-  "chime.title": "Saheli Chime & Notification Sound",
+  "chime.title": "CYCLO Chime & Notification Sound",
   "chime.volume": "Chime Volume",
   "comm.adultSpace": "Adult Community (18+)",
   "comm.badge": "Moderated & Pseudonymous",
@@ -390,7 +390,7 @@ export default {
   "comm.postTitlePh": "What is on your mind?",
   "comm.postingAs": "Your alias:",
   "comm.privacyNotice":
-    "Posts are pseudonymous (e.g. Saheli 4821) and stored on our secure community server. Your private cycle tracking records are NEVER linked to community posts.",
+    "Posts are pseudonymous (e.g. CYCLO 4821) and stored on our secure community server. Your private cycle tracking records are NEVER linked to community posts.",
   "comm.reply": "Reply",
   "comm.replyPh": "Write a supportive reply...",
   "comm.report": "Report",
@@ -428,7 +428,7 @@ export default {
   "common.delete": "Delete",
   "common.demoBadge": "Demo data — not real records",
   "common.disclaimer":
-    "Saheli gives educational information only. It is not a substitute for a doctor's check-up or advice.",
+    "CYCLO gives educational information only. It is not a substitute for a doctor's check-up or advice.",
   "common.estimate": "Estimate",
   "common.external": "(opens an external website)",
   "common.fertilityDisclaimer": "This is an estimate. It can't be used to prevent pregnancy.",
@@ -464,7 +464,7 @@ export default {
   "companion.actionPlay": "Gentle Play",
   "companion.actionRest": "Cozy Rest",
   "companion.adoptAction": "Adopt This Friend",
-  "companion.adoptionSubtitle": "Choose a companion to join your Saheli journey.",
+  "companion.adoptionSubtitle": "Choose a companion to join your CYCLO journey.",
   "companion.adoptionTitle": "Meet Your New Companion",
   "companion.cancel": "Cancel",
   "companion.careActions": "Care & Mindful Moments",
@@ -518,7 +518,7 @@ export default {
   "companion.streakFreeBadge": "Zero Streak Pressure",
   "companion.subtitle":
     "A gentle, on-device virtual friend that grows with your care and mindful moments",
-  "companion.title": "My Saheli Companion",
+  "companion.title": "My CYCLO Companion",
   "companion.visitCompanion": "Visit Companion",
   "cond.insights.badge": "Your Health Context",
   "cond.insights.desc":
@@ -565,12 +565,12 @@ export default {
   "cond.onboarding.otherPlaceholder": "Specify condition name (optional)",
   "cond.onboarding.preferNotToSay": "Prefer not to say / None known",
   "cond.onboarding.privacyDesc":
-    "Saheli provides health education only. Your conditions stay encrypted on your device and are never shared or used to diagnose you.",
+    "CYCLO provides health education only. Your conditions stay encrypted on your device and are never shared or used to diagnose you.",
   "cond.onboarding.privacyTitle": "Private & Non-Diagnostic",
   "cond.onboarding.searchPlaceholder": "Search health conditions...",
   "cond.onboarding.statusLabel": "Current status",
   "cond.onboarding.subtitle":
-    "Optional and private. Select any conditions so Saheli can offer relevant self-care articles and non-diagnostic educational information.",
+    "Optional and private. Select any conditions so CYCLO can offer relevant self-care articles and non-diagnostic educational information.",
   "cond.onboarding.title": "Any existing health conditions?",
   "cond.selectedCount": "selected",
   "cond.settings.activeConditions": "Saved Conditions",
@@ -680,14 +680,14 @@ export default {
   "discover.searchPlaceholder": "Search articles by topic, question, or keyword...",
   "discover.subtitle":
     "Evidence-based articles on menstrual health, product choices, hygiene, and emergency guidance when supplies run out.",
-  "discover.title": "Saheli Discover",
+  "discover.title": "CYCLO Discover",
   "doc.call108": "Call 108 (ambulance)",
   "doc.call112": "Call 112 (emergency)",
-  "doc.cantTrack": "Signs Saheli can't see in your logs",
+  "doc.cantTrack": "Signs CYCLO can't see in your logs",
   "doc.evidence": "From your logs",
   "doc.guidanceLabel": "Worth discussing with a doctor",
   "doc.intro":
-    "Saheli checks your saved logs against guidance from the NHS, ACOG and others. It cannot diagnose anything.",
+    "CYCLO checks your saved logs against guidance from the NHS, ACOG and others. It cannot diagnose anything.",
   "doc.next": "What you can do",
   "doc.none":
     "Nothing in your logs matches these checks right now. If something feels wrong, you can still see a doctor.",
@@ -795,9 +795,9 @@ export default {
   "feedback.sev.medium": "Medium",
   "feedback.submitReport": "Submit Report",
   "feedback.subtitle":
-    "Help us improve Saheli. Your reports are strictly scrubbed of menstrual histories and encryption keys.",
+    "Help us improve CYCLO. Your reports are strictly scrubbed of menstrual histories and encryption keys.",
   "feedback.successDesc":
-    "Thank you for helping us make Saheli better. Your report has been acknowledged by our engineering team.",
+    "Thank you for helping us make CYCLO better. Your report has been acknowledged by our engineering team.",
   "feedback.successTitle": "Report Received",
   "feedback.title": "Report an Issue or Suggestion",
   "flash.addToCompare": "Compare",
@@ -880,8 +880,8 @@ export default {
   "imp.csvNoValidEntries": "No valid cycle records found in this CSV file.",
   "imp.notJson": "This file isn't valid JSON.",
   "imp.unsupportedPdfNoPayload":
-    "This PDF file does not contain a machine-readable Saheli backup payload. To restore records, select a valid Saheli export file.",
-  "imp.wrongFormat": "This isn't a Saheli backup file.",
+    "This PDF file does not contain a machine-readable CYCLO backup payload. To restore records, select a valid CYCLO export file.",
+  "imp.wrongFormat": "This isn't a CYCLO backup file.",
   "ins.adolescentNotice":
     "For teenagers under 18: Cycles commonly range between 21 and 45 days in the first few years after periods begin (ACOG guidance).",
   "ins.adolescentTitle": "Teenager / adolescent cycle guidance",
@@ -1149,13 +1149,13 @@ export default {
   "onb.startPrivately": "Start privately",
   "onb.step": "Step {current} of {total}",
   "onb.step1Desc":
-    "Welcome to Saheli — a private, supportive space to track your periods, understand your body, and get trusted health answers.",
+    "Welcome to CYCLO — a private, supportive space to track your periods, understand your body, and get trusted health answers.",
   "onb.step1Title": "Choose your language",
   "onb.step2Title": "Age & Care Setup",
   "onb.step3Title": "Privacy & PIN Lock",
   "onb.step4Title": "How would you like to start?",
   "onb.tagline": "Understand your cycle. Feel more informed.",
-  "onb.title": "Welcome to Saheli",
+  "onb.title": "Welcome to CYCLO",
   "onb.under18Desc":
     "Normal cycles for teenagers can range from 21 to 45 days. Fertility predictions are hidden for your privacy and safety.",
   "onb.unlockData": "Unlock my data",
@@ -1343,7 +1343,7 @@ export default {
   "push.enableBtn": "Enable Reminders",
   "push.enabled": "Background notifications active.",
   "push.optInDesc":
-    "To receive reminders when the app is closed, Saheli schedules anonymous check-in alerts with your browser. No personal health notes or cycle details are ever sent to the reminder server.",
+    "To receive reminders when the app is closed, CYCLO schedules anonymous check-in alerts with your browser. No personal health notes or cycle details are ever sent to the reminder server.",
   "push.optInTitle": "Enable Phone Reminders",
   "push.title": "Background Reminders",
   "push.unconfigured":
@@ -1356,7 +1356,7 @@ export default {
   "pwa.installDescDiscreet": "Add Diary to your home screen for private, quick offline access.",
   "pwa.installDiscreet": "Install Diary",
   "pwa.installed": "Installed on this device (offline ready)",
-  "pwa.installedDesc": "Saheli is installed as a home screen app and works offline.",
+  "pwa.installedDesc": "CYCLO is installed as a home screen app and works offline.",
   "pwa.iosGuide":
     "To install on iPhone or iPad: tap the Share button in Safari, then select 'Add to Home Screen'.",
   "pwa.offline": "Offline mode – diary and health guides remain fully available",
@@ -1365,7 +1365,7 @@ export default {
   "pwa.offlineTitle": "Offline Access",
   "pwa.updateLater": "Later",
   "pwa.updateNow": "Refresh to update",
-  "pwa.updateReady": "A new version of Saheli is ready.",
+  "pwa.updateReady": "A new version of CYCLO is ready.",
   "pwa.updateReadyDiscreet": "A new version of Diary is ready.",
   "reg.insufficient": "Not enough complete cycles yet to describe regularity.",
   "reg.irregular":
@@ -1375,7 +1375,7 @@ export default {
   "reg.regular": "Your recent cycles look fairly regular (they vary by {spread} days).",
   "rem.addMed": "Add medicine reminder",
   "rem.closedNote":
-    "Reminders work while Saheli is open in your browser. They may not appear when the app is closed.",
+    "Reminders work while CYCLO is open in your browser. They may not appear when the app is closed.",
   "rem.custom": "Custom reminder",
   "rem.customText": "Reminder text",
   "rem.daily": "Daily check-in",
@@ -1717,8 +1717,8 @@ export default {
   "set.fertility": "Show ovulation estimates",
   "set.fertilityDesc": "Hidden by default for under 18.",
   "set.health": "Health settings",
-  "set.import": "Import Saheli Data",
-  "set.importCorrupt": "Could not read this file. Please choose a valid Saheli export.",
+  "set.import": "Import CYCLO Data",
+  "set.importCorrupt": "Could not read this file. Please choose a valid CYCLO export.",
   "set.importDemoBlock": "Leave demo mode first to import your records.",
   "set.importDone": "Import complete.",
   "set.importMerge": "Add new entries only (keep mine)",
@@ -1757,7 +1757,7 @@ export default {
   "set.secretTypePin": "4-Digit PIN",
   "set.sharedLimitations": "What local storage cannot protect",
   "set.sharedLimitationsDesc":
-    "Anyone holding your unlocked phone while Saheli is open can read the screen. Browser history may still show visited pages, and installed app icons are visible on the home screen.",
+    "Anyone holding your unlocked phone while CYCLO is open can read the screen. Browser history may still show visited pages, and installed app icons are visible on the home screen.",
   "set.sharedPhone": "Shared device privacy guide",
   "set.sharedPhoneDesc":
     "Understand what is protected on a shared phone and how to keep your health diary private.",
@@ -1828,7 +1828,7 @@ export default {
   "today.fertility.adolescentTitle": "Adolescent Cycle Rhythms",
   "today.fertility.disabled": "Ovulation estimates are currently turned off in Settings.",
   "today.fertility.eduGeneral":
-    "Ovulation timing is sensitive to lifestyle, stress, sleep, and hormonal variations. Saheli calculates estimates strictly from consistent historical data and withholds them when rhythms fluctuate naturally.",
+    "Ovulation timing is sensitive to lifestyle, stress, sleep, and hormonal variations. CYCLO calculates estimates strictly from consistent historical data and withholds them when rhythms fluctuate naturally.",
   "today.fertility.eduNote":
     "Ovulation is when an ovary releases an egg, typically 12 to 16 days before the next period starts. Calendar estimates are mathematical approximations and must never be used for contraception.",
   "today.fertility.eduTitle": "About Ovulation Estimates",
@@ -1873,7 +1873,7 @@ export default {
   "today.painLevel": "Pain: {n}/10",
   "today.paused": "Period estimates are paused.",
   "today.progressDesc":
-    "Every body has its own rhythm. After you log 3 complete periods, Saheli will show your cycle length range and future estimates.",
+    "Every body has its own rhythm. After you log 3 complete periods, CYCLO will show your cycle length range and future estimates.",
   "today.progressTitle": "Building your personal cycle profile",
   "today.quickLinks": "Helpful resources for today",
   "today.resetDefaults": "Reset defaults",
@@ -1916,7 +1916,7 @@ export default {
   "visit.customize": "Customize before printing or sharing",
   "visit.cycles": "Recent cycles",
   "visit.demoWarn": "DEMO DATA — this summary uses made-up records, not your real history.",
-  "visit.generated": "Created on {date} with Saheli. Based on the person's own logs.",
+  "visit.generated": "Created on {date} with CYCLO. Based on the person's own logs.",
   "visit.guidance": "Checks flagged in the app",
   "visit.includeCycles": "Include cycle history",
   "visit.includeGuidance": "Include health guidance notes",
@@ -1953,7 +1953,7 @@ export default {
   "guide.clearingDesc":
     "Clearing your browser site data or cookies may erase your local records. Be sure to export periodic backups.",
   "guide.intro":
-    "How Saheli keeps your personal health data private and completely on your device.",
+    "How CYCLO keeps your personal health data private and completely on your device.",
   "guide.storage": "Local IndexedDB Storage",
   "guide.storageDesc":
     "All your diary entries, cycle records and settings remain strictly stored in your browser's private IndexedDB.",
@@ -2011,11 +2011,11 @@ export default {
   "set.customPh": "e.g., Lower back ache, bloating...",
   "set.customSymptoms": "Custom Symptoms",
   "set.demoActiveDesc":
-    "You are currently exploring Saheli in demo mode. Your real records are safely stored separately.",
+    "You are currently exploring CYCLO in demo mode. Your real records are safely stored separately.",
   "set.export": "Export Records",
   "set.exportDesc": "Save an encrypted JSON backup, CSV spreadsheet, or medical visit summary PDF.",
   "set.importDesc":
-    "Restore diary records from a Saheli JSON backup, CSV spreadsheet, or clinical PDF summary.",
+    "Restore diary records from a CYCLO JSON backup, CSV spreadsheet, or clinical PDF summary.",
   "set.pregnancyDesc": "Pause cycle predictions and phase estimates while pregnant.",
   "set.pregnancyMode": "Pregnancy Mode",
   "set.previewConflicts": "conflicts detected",
@@ -2024,7 +2024,7 @@ export default {
   "set.trackedDesc": "Choose which symptom categories and custom signs you want to log daily.",
   "set.trackedSymptoms": "Tracked Symptoms",
   "set.tryDemoDesc":
-    "Experience Saheli with realistic, safe sample cycle logs without altering your personal records.",
+    "Experience CYCLO with realistic, safe sample cycle logs without altering your personal records.",
   "set.wipe": "Wipe All Data",
   "set.wipeBtn": "Erase Everything",
   "set.wipeConfirm":
@@ -2209,7 +2209,7 @@ export default {
   "error.pageDesc": "Something went wrong on our end. You can try refreshing or head back home.",
   "error.tryAgain": "Try again",
   "error.goHome": "Go home",
-  "export.summaryTitle": "Saheli Menstrual Health Summary",
+  "export.summaryTitle": "CYCLO Menstrual Health Summary",
   "export.summaryDocNote":
     "Use this document for doctor appointments. For full database restoration, use Encrypted JSON.",
   "export.completedCycles": "Completed Cycles",
@@ -2266,7 +2266,7 @@ export default {
   "comm.confirmWipeDesc": "Are you absolutely sure? This cannot be undone.",
   "comm.confirmWipeBtn": "Yes, Permanently Delete",
   "comm.cancel": "Cancel",
-  "comm.reportPrompt": "Help keep Saheli safe. Please specify why this content should be reviewed:",
+  "comm.reportPrompt": "Help keep CYCLO safe. Please specify why this content should be reviewed:",
   "comm.reportReasonInappropriate": "Inappropriate language",
   "comm.reportReasonMedical": "Medical misinformation",
   "comm.reportReasonPii": "Contains personal contact info / PII",
@@ -2313,7 +2313,7 @@ export default {
   "rhythm.srNext": " Next estimated period range is {range}.",
   "rem.nextPeriodDesc": "Gentle heads-up 2 days before your predicted cycle window",
   "diva.privacyFirewall": "Privacy Firewall",
-  "diva.workspaceTitle": "Saheli AI Workspace",
+  "diva.workspaceTitle": "CYCLO AI Workspace",
   "diva.workspaceSubtitle":
     "Coordinate with DIVA or jump directly to your specialized companions. Reorder or customize your cards anytime.",
   "diva.resetOrder": "Default Layout",
@@ -2321,7 +2321,7 @@ export default {
   "diva.moveDown": "Move down",
   "diva.openAssistant": "Open Assistant",
   "diva.dragHandle": "Drag to reorder card",
-  "lock.title": "Saheli Vault",
+  "lock.title": "CYCLO Vault",
   "lock.subtitle": "Your health records are encrypted on this device.",
   "lock.enterSecret": "Please enter your secret",
   "lock.wrongSecret": "Incorrect unlock secret. Please try again.",
@@ -2338,8 +2338,8 @@ export default {
   "lock.recover": "Recover Vault",
   "lock.backToSecret": "Back to normal unlock",
   "lock.screenAria": "Application Lock Screen",
-  "set.vaultTitle": "Saheli Identity & Vault",
-  "set.serialId": "Saheli Serial ID",
+  "set.vaultTitle": "CYCLO Identity & Vault",
+  "set.serialId": "CYCLO Serial ID",
   "set.serialIdDesc": "Your anonymous installation identity. Never shared without your consent.",
   "set.lockMethod": "Application Lock Method",
   "set.recoveryKeyTitle": "Account-Free Emergency Recovery Key",
@@ -2347,7 +2347,7 @@ export default {
     "If you forget your lock secret, this key restores access to your encrypted vault.",
   "set.showRecoveryKey": "Show Recovery Key",
   "set.autoLockTimeout": "Auto-Lock Inactivity Timeout",
-  "partner.badge": "Saheli Partner Connect (E2EE)",
+  "partner.badge": "CYCLO Partner Connect (E2EE)",
   "partner.title": "Partner Connect",
   "partner.subtitle":
     "Secure, end-to-end encrypted companion view. 100% voluntary, read-only for partners.",
@@ -2408,7 +2408,7 @@ export default {
   "partner.confirmRevoke":
     "Are you sure you want to disconnect your partner? They will immediately lose access to all shared cycle updates.",
   "onb.roleTitle": "Choose Your Experience",
-  "onb.roleSubtitle": "How would you like to use Saheli?",
+  "onb.roleSubtitle": "How would you like to use CYCLO?",
   "onb.roleOwnerTitle": "I'm a Cycle Owner",
   "onb.roleOwnerDesc":
     "Track your menstrual cycle, symptoms, and wellness with age-adapted guidance.",
@@ -2428,7 +2428,7 @@ export default {
     "Used solely to adapt health guidance, predictions, and community features to your age. Never leaves your phone.",
   "onb.missingDobTitle": "Add your Date of Birth for Personalized Care",
   "onb.missingDobDesc":
-    "Saheli customizes clinical thresholds, cycle predictions, and health education to your exact age group. Your records stay encrypted on this device.",
+    "CYCLO customizes clinical thresholds, cycle predictions, and health education to your exact age group. Your records stay encrypted on this device.",
   "onb.addDob": "Add Date of Birth",
   "onb.dobDay": "Day",
   "onb.dobMonth": "Month",
@@ -2441,8 +2441,8 @@ export default {
   "onb.dobPrivacyNotice":
     "No email, phone number, or online account required. Your date of birth is encrypted locally on your phone.",
   "onb.setupTitle": "Automatic Setup & Protection",
-  "onb.setupSubtitle": "Creating your unique Saheli Serial ID and encrypted local vault.",
-  "onb.setupSerialId": "Your Saheli Serial ID",
+  "onb.setupSubtitle": "Creating your unique CYCLO Serial ID and encrypted local vault.",
+  "onb.setupSerialId": "Your CYCLO Serial ID",
   "onb.setupVaultReady": "Encrypted Local Vault Ready (AES-GCM-256)",
   "onb.setupLockPrompt": "Add an Application Lock (Optional)",
   "onb.setupLockDesc":
@@ -2460,7 +2460,7 @@ export default {
   "onb.entryPartnerAction": "Enter Partner Connect",
   "onb.entryPartnerNote":
     "You will need an invitation or pairing code from a cycle owner to view records.",
-  "adult.transitionTitle": "A New Chapter of Saheli",
+  "adult.transitionTitle": "A New Chapter of CYCLO",
   "adult.transitionDesc":
     "Happy 18th Birthday! You are now eligible to access adult health predictions, full community discussions, and unrestricted partner settings.",
   "adult.transitionUpdate": "Update My Experience",
@@ -2468,13 +2468,13 @@ export default {
   "adult.modalTitle": "Unlock Adult Experience",
   "adult.modalIntro": "As an adult (18+), you can now enable additional capabilities:",
   "adult.modalPoint1": "Ovulation and fertile window estimates",
-  "adult.modalPoint2": "Saheli community peer discussions",
+  "adult.modalPoint2": "CYCLO community peer discussions",
   "adult.modalPoint3": "Full partner sharing controls",
   "adult.modalPrivacy":
     "All your existing cycle logs, companion pets, and settings are preserved. Your date of birth remains private and encrypted on your device.",
   "adult.modalConfirm": "Confirm Adult Experience",
   "adult.modalCancel": "Keep Current Settings",
-  "set.roleTitle": "My Saheli Experience",
+  "set.roleTitle": "My CYCLO Experience",
   "set.roleDesc": "Current Role: {role}",
   "set.roleOwner": "Cycle Owner",
   "set.rolePartner": "Partner",
@@ -2496,10 +2496,10 @@ export default {
   "vault.storageDesc":
     "All sensitive health logs and diary entries are sealed using authenticated AES-256-GCM encryption on this device. This encryption protects your records even without a PIN.",
   "vault.appLockTitle": "App Lock",
-  "vault.appLockStatus": "Choose how to unlock Saheli.",
+  "vault.appLockStatus": "Choose how to unlock CYCLO.",
   "vault.accessTitle": "Encrypted Data Access",
   "vault.accessUnlocked": "Your private records are unlocked",
   "vault.accessLocked": "Unlock your private records to change security settings.",
   "vault.accessExplanation":
-    "The encrypted vault is Saheli's protected local storage for your personal records. It is not a separate account and does not require an online login.",
+    "The encrypted vault is CYCLO's protected local storage for your personal records. It is not a separate account and does not require an online login.",
 };

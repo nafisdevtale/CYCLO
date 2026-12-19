@@ -1,7 +1,7 @@
 {
-  "name": "Saheli – Menstrual Health Companion",
-  "short_name": "Saheli",
-  "description": "Private, local-first menstrual health companion with cycle tracking and reliable medical guidance in English and Hindi.",
+  "name": "CYCLO – Period & Cycle Tracker",
+  "short_name": "CYCLO",
+  "description": "A private, local-first period and cycle tracker with health education and personal insights.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -9,7 +9,11 @@
   "background_color": "#fcf8f6",
   "theme_color": "#a34438",
   "lang": "en",
-  "categories": ["health", "medical", "lifestyle"],
+  "categories": [
+    "health",
+    "medical",
+    "lifestyle"
+  ],
   "icons": [
     {
       "src": "/icon.svg",
