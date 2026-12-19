@@ -144,7 +144,7 @@ describe("Saheli 8.0 — DIVA Interactive UI Acceptance", () => {
   it("renders coordinator header, tagline, and all three specialists in the legend", () => {
     render(<Diva />);
 
-    expect(screen.getByText("Diva — Your Saheli AI Coordinator")).toBeDefined();
+    expect(screen.getByText("DIVA — Your CYCLO AI Coordinator")).toBeDefined();
     expect(screen.getByText("One conversation. Three specialists.")).toBeDefined();
 
     // Specialist legend
