@@ -21,8 +21,8 @@ describe("PWA Web App Manifest", () => {
   });
 
   it("manifest includes required PWA identification and display properties", () => {
-    expect(manifest.name).toBe("Saheli – Menstrual Health Companion");
-    expect(manifest.short_name).toBe("Saheli");
+    expect(manifest.name).toBe("CYCLO – Period & Cycle Tracker");
+    expect(manifest.short_name).toBe("CYCLO");
     expect(manifest.start_url).toBe("/");
     expect(manifest.scope).toBe("/");
     expect(manifest.display).toBe("standalone");
