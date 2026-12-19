@@ -32,15 +32,15 @@ Saheli was presented at HackCache, where Team Xspark secured fourth place. The r
 
 ## Product areas
 
-| Area | What it provides |
-| --- | --- |
-| Daily tracking | Today dashboard, period logging, calendar, and symptom records |
-| Insights | Summaries and patterns derived from the history a user has entered |
-| Learn & guidance | Cycle education, health topics, safety guidance, and visit preparation |
-| AI workspace | DIVA coordination and specialist experiences; remote inference is optional |
-| Self-care & discovery | Educational resources, comfort suggestions, and curated content |
+| Area                   | What it provides                                                              |
+| ---------------------- | ----------------------------------------------------------------------------- |
+| Daily tracking         | Today dashboard, period logging, calendar, and symptom records                |
+| Insights               | Summaries and patterns derived from the history a user has entered            |
+| Learn & guidance       | Cycle education, health topics, safety guidance, and visit preparation        |
+| AI workspace           | DIVA coordination and specialist experiences; remote inference is optional    |
+| Self-care & discovery  | Educational resources, comfort suggestions, and curated content               |
 | Community & connection | Pseudonymous community and partner features, subject to service configuration |
-| Privacy & controls | App lock, discreet presentation, data export/import, and deletion controls |
+| Privacy & controls     | App lock, discreet presentation, data export/import, and deletion controls    |
 
 Feature availability can depend on browser support, user settings, and configured backend services.
 
@@ -82,16 +82,16 @@ Saheli includes deterministic safety guidance and educational references, but au
 
 ## Technology
 
-| Layer | Technologies |
-| --- | --- |
-| UI | React 19, TypeScript, Vite |
-| Styling | Tailwind CSS v4 |
-| Routing | TanStack Router |
-| Local persistence | IndexedDB |
-| Encryption | Web Crypto API |
+| Layer             | Technologies                                                  |
+| ----------------- | ------------------------------------------------------------- |
+| UI                | React 19, TypeScript, Vite                                    |
+| Styling           | Tailwind CSS v4                                               |
+| Routing           | TanStack Router                                               |
+| Local persistence | IndexedDB                                                     |
+| Encryption        | Web Crypto API                                                |
 | Optional services | Supabase, server endpoints, Web Push, AI provider integration |
-| Testing | Vitest, React Testing Library, JSDOM |
-| Code quality | ESLint, Prettier |
+| Testing           | Vitest, React Testing Library, JSDOM                          |
+| Code quality      | ESLint, Prettier                                              |
 
 The dependency and script definitions in [package.json](package.json) are the source of truth for the current toolchain.
 
