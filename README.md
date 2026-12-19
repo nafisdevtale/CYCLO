@@ -164,4 +164,4 @@ This project is distributed under the [MIT License](https://opensource.org/licen
 
 ---
 
-*Saheli — a more private, thoughtful space for understanding your cycle and wellbeing.*
+_Saheli — a more private, thoughtful space for understanding your cycle and wellbeing._
