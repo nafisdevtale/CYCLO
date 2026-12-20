@@ -11,7 +11,7 @@
 
 ## Hackathon recognition
 
-**4th Place — HackCache** | **Team Xspark**
+**🏆4th Place — HackCache** | **Team Xspark**
 
 Originally presented as Saheli, CYCLO was presented at HackCache, where Team Xspark secured fourth place. The result is listed on the [official HackCache leaderboard](https://cachedinfo.in/hackcache).
 
