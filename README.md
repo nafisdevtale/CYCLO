@@ -2,7 +2,6 @@
 
 [![CI](https://github.com/nafisdevtale/CYCLO/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nafisdevtale/CYCLO/actions/workflows/ci.yml)
 
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Built with React](https://img.shields.io/badge/React-19-149eca?logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript)](https://www.typescriptlang.org/)
