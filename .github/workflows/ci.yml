@@ -1,4 +1,4 @@
-name: Saheli CI Verification Suite
+name: CYCLO CI Verification Suite
 
 on:
   push:
